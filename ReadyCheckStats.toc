@@ -1,4 +1,4 @@
-## Interface: 120007, 120100
+## Interface: 120105
 ## Title: Ready Check Stats
 ## IconTexture: Interface\Icons\Achievement_GuildPerk_EverybodysFriend
 ## Notes: Ready check tracker with MVPs, response times, and raid trends
