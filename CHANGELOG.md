@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.8
+- Update Interface to 120105 for patch 12.1.5
+
 ## 1.2.7
 - Group filter buttons are now ordered by how often you raid with each group, so your usual group comes first
 - When there are more groups than fit on the row, scroll through them with the mouse wheel
